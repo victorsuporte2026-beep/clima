@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1366, initial-scale=1.0" />
+    <title>Previsão do Tempo - Vila Leopoldina</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="screen" aria-label="Painel de previsão do tempo">
+      <div class="space-overlay" aria-hidden="true"></div>
+      <div class="earth-glow" aria-hidden="true"></div>
+      <div class="earth-body" aria-hidden="true"></div>
+
+      <section class="content-layer">
+        <header class="topbar">
+          <h1 id="page-title">PREVISÃO DO TEMPO - VILA LEOPOLDINA</h1>
+        </header>
+
+        <section class="forecast-card" aria-labelledby="page-title">
+          <div id="forecast-list" class="forecast-list" role="list"></div>
+          <div id="error-state" class="empty-state hidden" aria-live="polite">
+            Não foi possível carregar a previsão do tempo.
+          </div>
+        </section>
+
+        <div class="meta-bar">
+          <span id="source-credit">Fonte: Open-Meteo</span>
+          <span id="last-update">Atualizando...</span>
+        </div>
+
+        <footer class="ad-footer">
+          <div id="footer-text" class="ad-footer__text">(11) 9 3334-7355  -  ANUNCIE AQUI</div>
+        </footer>
+      </section>
+    </main>
+
+    <template id="forecast-row-template">
+      <article class="forecast-row" role="listitem">
+        <span class="forecast-row__day"></span>
+        <span class="forecast-row__min"></span>
+        <span class="forecast-row__line" aria-hidden="true"></span>
+        <span class="forecast-row__max"></span>
+      </article>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
